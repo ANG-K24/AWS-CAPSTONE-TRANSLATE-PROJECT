@@ -92,7 +92,7 @@ A sample `test.json` file is provided in the root of the project. You can use th
  
 1.  **Upload the test file:**
  
-    ```bash
+    ```powershell
     aws s3 cp test.json s3://<your-input-bucket-name>/uploads/test.json
     ```
  
